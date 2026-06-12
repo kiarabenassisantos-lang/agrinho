@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="game.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Agrinho <span>2026</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#jogo">O Jogo</a></li>
+                    <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Agro Forte, Futuro Sustentável</h2>
+                    <h3>kiara benassi, 1B Colegio Estadual Professor Paulo Freire
+                    <p>Aprenda a cultivar o futuro da nossa terra com tecnologia e respeito ao meio ambiente.</p>
+                    <a href="#jogo" class="btn-primary">Jogar Agora</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="jogo" class="game-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Fazenda Sustentável Agrinho</h2>
+                    <p>Gerencie sua fazenda: plante, colha e proteja a natureza para vencer!</p>
+                </div>
+                
+                <div id="game-container" class="game-wrapper">
+                    <div class="game-stats">
+                        <div class="stat-item">
+                            <span class="label">Moedas:</span>
+                            <span id="money">100</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="label">Sustentabilidade:</span>
+                            <div class="progress-bar">
+                                <div id="eco-bar" class="progress-fill" style="width: 50%;"></div>
+                            </div>
+                            <span id="eco-score">50%</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="label">Dia:</span>
+                            <span id="day">1</span>
+                        </div>
+                    </div>
+
+                    <div class="game-board" id="farm-grid">
+                        <!-- Grid será gerado via JS -->
+                    </div>
+
+                    <div class="game-controls">
+                        <button class="control-btn active" data-action="plant" title="Plantar Sementes">
+                            <span class="icon">🌱</span> Plantar
+                        </button>
+                        <button class="control-btn" data-action="water" title="Regar Plantas">
+                            <span class="icon">💧</span> Regar
+                        </button>
+                        <button class="control-btn" data-action="harvest" title="Colher">
+                            <span class="icon">🧺</span> Colher
+                        </button>
+                        <button class="control-btn" data-action="eco" title="Ação Sustentável">
+                            <span class="icon">🌳</span> Preservar
+                        </button>
+                    </div>
+                    
+                    <div id="game-msg" class="game-message">Selecione uma ação e clique na terra!</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sustentabilidade" class="info-section">
+            <div class="container">
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">♻️</div>
+                        <h3>Uso da Água</h3>
+                        <p>No jogo, regar na hora certa economiza recursos e mantém a planta saudável.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🌿</div>
+                        <h3>Rotação de Culturas</h3>
+                        <p>Variar o que você planta ajuda a manter o solo rico em nutrientes naturalmente.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">☀️</div>
+                        <h3>Energia Limpa</h3>
+                        <p>O agro moderno utiliza o sol e o vento para produzir de forma limpa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Projeto Agrinho - Agro Forte, Futuro Sustentável</p>
+            <p>Desenvolvido para fins educativos.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="game.js"></script>
+    <script src="ui.js"></script>
+</body>
+</html>
